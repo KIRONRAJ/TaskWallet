@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Wallet Shape -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M30,40h48c2.2,0 4,1.8 4,4v20c0,2.2 -1.8,4 -4,4H30c-2.2,0 -4,-1.8 -4,-4V44C26,41.8 27.8,40 30,40z" />
+    <!-- Flap -->
+    <path
+        android:fillColor="#FB8C00"
+        android:pathData="M66,46h16v12h-16c-3.3,0 -3.3,-12 0,-12z" />
+    <!-- Flap Button -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,52a2,2 0 1,1 4,0a2,2 0 1,1 -4,0" />
+    <!-- Checkmark representing tasks -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M38,52l5,5l10,-10" />
+</vector>
